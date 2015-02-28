@@ -1,5 +1,5 @@
 #### 1. Why does this project need to exist?
-#### In my opinion, it's an extremely good example of a real world situation (in terms of web design). Site design and management is something that is fundamental to the majority of businesses.
+In my opinion, it's an extremely good example of a real world situation (in terms of web design). Site design and management is something that is fundamental to the majority of businesses.
 
 #### 2. What aspects of this project are good user experiences?
 The ease of navigation, the ability to find the most common information quickly and easily, the aesthetics.
