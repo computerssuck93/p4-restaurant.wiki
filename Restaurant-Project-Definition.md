@@ -12,5 +12,3 @@ Well nowadays i would assume anyone who hasn't been to this restaurant previousl
 
 #### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
 responsive, simple, direct, MORE TIME...............................................................
-
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi.
